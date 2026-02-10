@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<title>Superheld Mega Meekers</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body {
+  margin: 0;
+  font-family: 'Comic Sans MS', system-ui, sans-serif;
+  background: linear-gradient(#87ceeb, #1e90ff);
+  color: #222;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+/* TITEL */
+h1 { margin-top: 10px; }
+
+/* ===== SUPERHELD MEEKEERS ===== */
+#meekers {
+  width: 120px;
+  height: 200px;
+  margin: 15px auto;
+  position: relative;
+  border-radius: 12px;
+  background: #ffd27f;
+  border: 2px solid #333;
+}
+.cape {
+  width: 140px;
+  height: 80px;
+  background: red;
+  position: absolute;
+  top: 0;
+  left: -10px;
+  border-radius: 70px 70px 0 0;
+  transform: rotate(0deg);
+}
+.head {
+  width: 100%;
+  height: 60px;
+  background: #ffcc99;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+  position: relative;
+}
+.eye {
+  width: 14px;
+  height: 14px;
+  background: black;
+  border-radius: 50%;
+  position: absolute;
+  top: 20px;
+}
+.eye.left { left: 30px; }
+.eye.right { right: 30px; }
+.mouth {
+  width: 40px;
+  height: 10px;
+  border-bottom: 4px solid #000;
+  border-radius: 0 0 20px 20px;
+  position: absolute;
+  bottom: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.snor {
+  width: 50px;
+  height: 12px;
+  background: #8b5a2b;
+  border-radius: 20px;
+  position: absolute;
+  bottom: 35px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* ===== CARD ===== */
+#card {
+  background: #fff8dc;
+  padding: 25px;
+  margin: 20px auto;
+  width: 90%;
+  max-width: 400px;
+  border-radius: 12px;
+  font-size: 1.6em;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+/* INPUTS */
+input, button {
+  padding: 10px;
+  font-size: 1em;
+  margin: 5px;
+  border-radius: 6px;
+  border: 1px solid #333;
+}
+
+/* HP */
+.bar {
+  width: 80%;
+  height: 20px;
+  background: #555;
+  margin: 6px auto;
+  border-radius: 10px;
+  overflow: hidden;
+}
+.hp { height: 100%; width: 100%; background: limegreen; }
+.enemy .hp { background: crimson; }
+
+.hidden { display: none; }
+
+/* ACHIEVEMENTS */
+#achievements {
+  width: 90%;
+  margin: 15px auto;
+  background: #fff4e1;
+  border-radius: 10px;
+  padding: 10px;
+}
+.ach {
+  background: #ffe0b2;
+  margin: 4px;
+  padding: 6px;
+  border-radius: 6px;
+}
+</style>
+</head>
+<body>
+
+<h1>Superheld Mega Meekers</h1>
+
+<div id="meekers">
+  <div class="cape"></div>
+  <div class="head">
+    <div class="eye left"></div>
+    <div class="eye right"></div>
+    <div class="mouth"></div>
+    <div class="snor"></div>
+  </div>
+</div>
+
+<p id="streak"></p>
+
+<!-- Knoppen voor geheime codes -->
+<div id="codes">
+  <input id="codeInput" placeholder="Voer geheime code in">
+  <button onclick="enter
